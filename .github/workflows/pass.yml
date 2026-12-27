@@ -1,0 +1,21 @@
+name: pass
+on:
+  pull_request:
+permissions: {}
+jobs:
+  one:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo one
+  two:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo two
+  three:
+    needs: [one, two]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo three
