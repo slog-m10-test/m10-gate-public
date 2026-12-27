@@ -1,0 +1,11 @@
+name: deploy
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: m10-gate
+    steps:
+      - run: echo deploy
